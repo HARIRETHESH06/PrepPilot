@@ -1,0 +1,8 @@
+{
+  "ConnectionStrings": {
+    "Default": "YOUR_NEON_POSTGRESQL_CONNECTION_STRING"
+  },
+  "Gemini": {
+    "ApiKey": "YOUR_GEMINI_API_KEY"
+  }
+}

@@ -1,0 +1,26 @@
+# .NET
+bin/
+obj/
+.vs/
+*.db
+*.db-shm
+*.db-wal
+# Local secrets (your Gemini API key goes here, never commit it)
+appsettings.Development.json
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# Misc
+.DS_Store
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+appsettings.Local.json
